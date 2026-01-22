@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Examples</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            line-height: 1.4;
+        }
+
+        h1 {
+            margin: 0 0 12px;
+        }
+
+        .hint {
+            margin: 0 0 18px;
+        }
+
+        .demo {
+            border: 2px solid #000;
+            padding: 12px;
+            margin: 12px 0 18px;
+        }
+
+        .row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .box {
+            background: lightgreen;
+            border: 1px solid green;
+            padding: 12px;
+            min-height: 90px;
+        }
+
+        .label {
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        /* static */
+        .static {
+            position: static;
+            top: 10px;
+            left: 10px;
+        }
+
+        /* relative */
+        .relative {
+            position: relative;
+            top: 10px;
+            left: 10px;
+        }
+
+        /* absolute (needs positioned parent) */
+        .relative-parent {
+            position: relative;
+            min-height: 160px;
+            background: #fafafa;
+            border: 1px solid #333;
+            padding: 12px;
+        }
+
+        .absolute {
+            position: absolute;
+            top: 100px;
+            right: 20px;
+            width: 160px;
+            min-height: auto;
+        }
+
+        /* fixed */
+        .fixed {
+            position: fixed;
+            right: 16px;
+            bottom: 16px;
+            width: 170px;
+            min-height: auto;
+        }
+
+        /* sticky */
+        .sticky-wrap {
+            height: 220px;
+            overflow: auto;
+            border: 1px solid #333;
+            background: #fafafa;
+        }
+
+        .sticky {
+            position: sticky;
+            top: 0;
+            background: lightgreen;
+            border-bottom: 1px solid green;
+            padding: 10px 12px;
+            font-weight: 700;
+        }
+
+        .spacer {
+            padding: 12px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Positioning</h1>
+    <p class="hint">Scroll inside the sticky demo and the page to see <strong>fixed</strong> and
+        <strong>sticky</strong>.</p>
+
+    <div class="demo">
+        <h2>1) static</h2>
+        <div class="row">
+            <div class="box static">
+                <div class="label">position: static</div>
+                Default behavior. <code>top/left</code> won’t move it.
+            </div>
+            <div class="box">
+                <div class="label">Normal box</div>
+                This box is next to static.
+            </div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>2) relative</h2>
+        <div class="row">
+            <div class="box relative">
+                <div class="label">position: relative</div>
+                Moved using <code>top</code> and <code>left</code>.
+            </div>
+            <div class="box">
+                <div class="label">Normal box</div>
+                Notice relative moves visually but still keeps its original space.
+            </div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>3) absolute</h2>
+        <div class="relative-parent">
+            <div class="label">Parent (position: relative)</div>
+            This parent is positioned, so the absolute child uses it as reference.
+            <div class="box absolute">
+                <div class="label">position: absolute</div>
+                Top-right inside parent.
+            </div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>4) sticky</h2>
+        <div class="sticky-wrap">
+            <div class="sticky">position: sticky (top: 0)</div>
+            <div class="spacer">
+                Scroll inside this box. The sticky bar stays at the top until you reach the end.
+                <p>More content…</p>
+                <p>More content…</p>
+                <p>More content…</p>
+                <p>More content…</p>
+                <p>More content…</p>
+                <p>More content…</p>
+                <p>More content…</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>5) fixed</h2>
+        <p>
+            Fixed is positioned relative to the viewport (screen). It stays in the same place when you scroll the page.
+        </p>
+        <p>Scroll the page to see the fixed box in the bottom-right corner.</p>
+    </div>
+
+    <div class="box fixed">
+        <div class="label">position: fixed</div>
+        Always bottom-right.
+    </div>
+
+    <div style="height: 600px;"></div>
+</body>
+
+</html>

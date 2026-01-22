@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bootstrap - Demonstration</title>
+
+    <!-- link cdn of bootstrap css&js -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+
+    <style>
+        .box {
+            background-color: blue;
+            /* height: 20vh; */
+            /* border: 1px solid gainsboro; */
+        }
+    </style>
+</head>
+
+<body>
+    <!-- 
+    <p class="text-danger">This is bootstrap lesson</p> -->
+
+    <!-- grid-sytem demo -->
+    <!-- grid-system based on flexbox: default column : 12 cols -->
+
+    <!-- 12/6 -->
+    <!-- <div class="row text-light">
+        <div class="col-6 bg-danger box">1</div>
+        <div class="col-6 box bg-success">2</div>
+    </div>
+
+    <div class="row text-light">
+        <div class="col-3 bg-danger box">1</div>
+        <div class="col-3 box bg-success">2</div>
+        <div class="col-3 bg-danger box">3</div>
+        <div class="col-3 box bg-success">4</div>
+    </div> -->
+
+
+    <!-- sub-grid-system-->
+    <!-- body of article -->
+
+    <section class="container overflow-hidden">
+        <section class="row gx-5 bg-primary"> <!--12-->
+            <!-- Article -->
+            <div class="col-8 bg-danger row p-5 "><!--8-->
+                <h1>Body Article</h1>
+                <!-- article 1 -->
+                <div class="col-6 bg-warning">
+                    <h1>Article 1</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quidem consequatur sint tempora
+                        officia obcaecati aliquam, porro repellendus aliquid cum repellat cumque, recusandae
+                        necessitatibus
+                        possimus. Inventore fugiat dolores exercitationem obcaecati.</p>
+                </div>
+
+                <!-- article 2 -->
+                <div class="col-6 bg-success">
+                    <h1>Article 2</h1>
+                    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum quidem consequatur sint tempora
+                        officia obcaecati aliquam, porro repellendus aliquid cum repellat cumque, recusandae
+                        necessitatibus
+                        possimus. Inventore fugiat dolores exercitationem obcaecati.</p>
+                </div>
+            </div>
+            <!--navigation -->
+            <div class="col-4 bg-warning">
+                <div>
+                    <h1>Quick Navigate</h1>
+                    <ul>
+                        <li>About</li>
+                        <li>Content</li>
+                        <li>SignUp</li>
+                        <li>FQA</li>
+                        <li>Introduction</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+    </section>
+
+
+
+   <div class="container text-center">
+  <div class="row gx-5">
+    <div class="col-6 box">
+      <div class="p-3">Custom column padding</div>
+    </div>
+    <div class="col-6 box">
+      <div class="p-3">Custom column padding</div>
+    </div>
+    <div class="col-6 box">
+      <div class="p-3">Custom column padding</div>
+    </div>
+    <div class="col-6 box">
+      <div class="p-3">Custom column padding</div>
+    </div>
+  </div>
+</div>
+
+</body>
+
+</html>

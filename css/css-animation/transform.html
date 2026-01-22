@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transform</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: rgb(148, 131, 100);
+            margin: 50px;
+            transition: transform 0.5s;
+            text-align: center ;
+        }
+
+        .box {
+             animation: myAnimation 2s linear 1s infinite alternate;
+        }
+
+        @keyframes myAnimation {
+            0% {
+                margin-left: 0;
+                transform: rotate(0deg) scale(1);
+            }
+            50% {
+                margin-left: 200px;
+                transform: rotate(180deg) scale(1.5);
+            }
+            100% {
+                margin-left: 300px;
+                transform: rotate(360deg) scale(1);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="box">😒</div>
+</html>

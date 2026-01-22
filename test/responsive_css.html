@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Responsive CSS Example</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            line-height: 1.4;
+            background: #f7f7f7;
+        }
+
+        .page {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 16px;
+        }
+
+        header {
+            background: #111;
+            color: #fff;
+            padding: 14px 16px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            margin: 0;
+            font-size: 18px;
+        }
+
+        header p {
+            margin: 6px 0 0;
+            opacity: 0.9;
+            font-size: 14px;
+        }
+
+        /* Layout: sidebar + main (desktop/tablet) */
+        .layout {
+            display: grid;
+            grid-template-columns: 260px 1fr;
+            gap: 12px;
+            margin-top: 12px;
+        }
+
+        nav,
+        main {
+            background: #fff;
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 12px;
+        }
+
+        nav a {
+            display: block;
+            padding: 10px 10px;
+            border-radius: 8px;
+            color: #111;
+            text-decoration: none;
+            border: 1px solid transparent;
+        }
+
+        nav a:hover {
+            border-color: #ddd;
+            background: #fafafa;
+        }
+
+        /* Responsive grid cards */
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 10px;
+            margin-top: 10px;
+        }
+
+        .card {
+            border: 1px solid #ddd;
+            border-radius: 10px;
+            padding: 12px;
+            background: #fafafa;
+            min-height: 90px;
+        }
+
+        .tag {
+            display: inline-block;
+            font-size: 12px;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 1px solid #ddd;
+            background: #fff;
+        }
+
+        /* Tablet: reduce columns */
+        @media (max-width: 900px) {
+            .layout {
+                grid-template-columns: 220px 1fr;
+            }
+
+            .cards {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        /* Phone: stack sidebar above content */
+        @media (max-width: 600px) {
+            .layout {
+                grid-template-columns: 1fr;
+            }
+
+            .cards {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="page">
+        <header>
+            <h1>Responsive CSS Example</h1>
+            <p>Resize the browser: sidebar stacks + cards change columns.</p>
+        </header>
+
+        <div class="layout">
+            <nav>
+                <strong>Menu</strong>
+                <a href="#">Home</a>
+                <a href="#">About</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <main>
+                <strong>Content</strong>
+                <div class="cards">
+                    <div class="card"><span class="tag">Card 1</span>
+                        <p>3 columns on desktop</p>
+                    </div>
+                    <div class="card"><span class="tag">Card 2</span>
+                        <p>2 columns on tablet</p>
+                    </div>
+                    <div class="card"><span class="tag">Card 3</span>
+                        <p>1 column on phone</p>
+                    </div>
+                    <div class="card"><span class="tag">Card 4</span>
+                        <p>Grid is responsive</p>
+                    </div>
+                    <div class="card"><span class="tag">Card 5</span>
+                        <p>Media queries</p>
+                    </div>
+                    <div class="card"><span class="tag">Card 6</span>
+                        <p>Max-width layout</p>
+                    </div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,79 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Sidebar -->
+<aside class="sidebar">
+    <div class="sidebar-header">
+        <h2 class="logo">FDG2</h2>
+        <button class="hamburger" id="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </div>
+    <nav id="nav">
+        <a class="active">Dashboard</a>
+        <a>Admin Management</a>
+        <a>Company</a>
+        <a>Employees</a>
+        <a>Warehouse</a>
+        <a>Contracts</a>
+    </nav>
+</aside>
+
+<!-- Main -->
+<main class="main">
+    <!-- Header -->
+    <header class="header">
+        <h1>Hello FDG2</h1>
+        <span>Admin Dashboard</span>
+    </header>
+
+    <!-- Cards -->
+    <section class="cards">
+        <div class="card">
+            <p>Subscribers</p>
+            <h2>578</h2>
+        </div>
+        <div class="card">
+            <p>Watch Time</p>
+            <h2>2467</h2>
+        </div>
+        <div class="card">
+            <p>Videos</p>
+            <h2>340</h2>
+        </div>
+        <div class="card">
+            <p>Likes</p>
+            <h2>645</h2>
+        </div>
+        <div class="card">
+            <p>Favorites</p>
+            <h2>645</h2>
+        </div>
+        <div class="card">
+            <p>Dislikes</p>
+            <h2>0</h2>
+        </div>
+    </section>
+</main>
+
+<script>
+    const hamburger = document.getElementById('hamburger');
+    const nav = document.getElementById('nav');
+
+    hamburger.addEventListener('click', () => {
+        nav.classList.toggle('active');
+        hamburger.classList.toggle('active');
+    });
+</script>
+
+</body>
+</html>

@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display Float</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            line-height: 1.4;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+        }
+
+        h2 {
+            margin: 18px 0 8px;
+            font-size: 18px;
+        }
+
+        p {
+            margin: 0 0 12px;
+        }
+
+        .demo {
+            border: 2px solid #000;
+            padding: 12px;
+            margin: 10px 0 18px;
+        }
+
+        .box {
+            background: lightgreen;
+            border: 1px solid green;
+            padding: 10px;
+            min-height: 80px;
+        }
+
+        .sidebar {
+            float: left;
+            width: 140px;
+            margin-right: 10px;
+        }
+
+        .content {
+            overflow: hidden;
+            /* simple way to keep content beside float */
+        }
+
+        /* Classic clearfix: makes the parent wrap floated children */
+        .clearfix::after {
+            content: "";
+            display: block;
+            clear: both;
+        }
+
+        .float-right {
+            float: right;
+            width: 160px;
+            margin-left: 10px;
+        }
+
+        .note {
+            background: #fafafa;
+            border: 1px solid #333;
+            padding: 10px;
+        }
+
+        code {
+            background: #f2f2f2;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Float (float / clear)</h1>
+    <p>Float is older layout technique. You usually need <code>clear</code> / clearfix.</p>
+
+    <div class="demo">
+        <h2>1) Float left (sidebar + content)</h2>
+        <div class="note clearfix">
+            <div class="box sidebar">Sidebar<br />float: left</div>
+            <div class="box content">
+                Content area. This text flows next to the floated sidebar.
+                Resize the window to see wrapping behavior.
+            </div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>2) Float right (image/card style)</h2>
+        <div class="note clearfix">
+            <div class="box float-right">Float right</div>
+            <div class="box">
+                This paragraph wraps around the floated box on the right.
+                If you want the next element to start below, use <code>clear: both</code>.
+            </div>
+            <div class="box" style="clear: both; margin-top: 10px;">
+                Cleared box (clear: both) — starts below the float.
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

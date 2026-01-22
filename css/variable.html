@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Variable</title>
+
+    <!-- using internal style -->
+     <style>
+        :root{
+            /* color */
+            --primary-color: #2904cd3c;
+            --secondary-color: #700ed23c;
+            --accent-color: #09953c3c;
+            /* fontsize */
+            --text-description: 14px;
+            --text-title: 32px; 
+            --text-heading: 40px;
+
+            /* font family */
+            --font-kh: 'Kantumruy-Pro'; 
+            --font-eng: 'Lexend';
+        }
+
+        /* apply style with css variable */
+        .box{
+            background: linear-gradient(0deg,var(--secondary-color) 0%, var(--accent-color) 100%);
+            width: 100px;
+            height: 100px;
+        }
+     </style>
+</head>
+<body>
+    <div class="box">
+
+    </div>
+</body>
+</html>

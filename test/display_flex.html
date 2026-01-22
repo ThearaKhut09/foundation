@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Display Flex</title>
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 20px;
+            font-family: system-ui, -apple-system, Segoe UI, Roboto, Arial, sans-serif;
+            line-height: 1.4;
+        }
+
+        h1 {
+            margin: 0 0 10px;
+        }
+
+        h2 {
+            margin: 18px 0 8px;
+            font-size: 18px;
+        }
+
+        p {
+            margin: 0 0 12px;
+        }
+
+        .demo {
+            border: 2px solid #000;
+            padding: 12px;
+            margin: 10px 0 18px;
+        }
+
+        .flex {
+            display: flex;
+            gap: 10px;
+            border: 1px solid #333;
+            padding: 10px;
+            background: #fafafa;
+        }
+
+        .item {
+            background: lightgreen;
+            border: 1px solid green;
+            padding: 12px;
+            min-width: 80px;
+            text-align: center;
+        }
+
+        /* Demo 1: basic row alignment */
+        .row {
+            justify-content: space-between;
+            align-items: center;
+            height: 120px;
+        }
+
+        /* Demo 2: wrapping */
+        .wrap {
+            flex-wrap: wrap;
+        }
+
+        /* Demo 3: grow/shrink */
+        .grow .item {
+            flex: 0 1 120px;
+        }
+
+        .grow .item.big {
+            flex: 2 1 120px;
+        }
+
+        .grow .item.mid {
+            flex: 1 1 120px;
+        }
+
+        code {
+            background: #f2f2f2;
+            padding: 2px 6px;
+            border-radius: 4px;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>CSS Flexbox (display: flex)</h1>
+    <p>Simple examples of <code>display: flex</code>: alignment, wrap, and flex grow.</p>
+
+    <div class="demo">
+        <h2>1) Row alignment</h2>
+        <p>Uses <code>justify-content: space-between</code> and <code>align-items: center</code>.</p>
+        <div class="flex row">
+            <div class="item">A</div>
+            <div class="item">B</div>
+            <div class="item">C</div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>2) Wrap items</h2>
+        <p>Uses <code>flex-wrap: wrap</code> so items move to next line.</p>
+        <div class="flex wrap">
+            <div class="item">1</div>
+            <div class="item">2</div>
+            <div class="item">3</div>
+            <div class="item">4</div>
+            <div class="item">5</div>
+            <div class="item">6</div>
+            <div class="item">7</div>
+            <div class="item">8</div>
+        </div>
+    </div>
+
+    <div class="demo">
+        <h2>3) Flex grow</h2>
+        <p>
+            The middle boxes grow using different <code>flex</code> values.
+            Try resizing the window.
+        </p>
+        <div class="flex grow">
+            <div class="item">Left</div>
+            <div class="item mid">Grow 1x</div>
+            <div class="item big">Grow 2x</div>
+            <div class="item">Right</div>
+        </div>
+    </div>
+</body>
+
+</html>

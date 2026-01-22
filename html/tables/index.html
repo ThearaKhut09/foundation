@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learn table</title>
+</head>
+
+<body>
+ <!-- we can define table (tabular data by using <table>) -->
+
+        <table border="1">
+            <colgroup>
+                <col span="1" style="background-color: lightblue">
+                <col span="1" style="background-color: lightgreen">
+                <col span="1" style="background-color: lightyellow">
+                <col span="1" style="background-color: lightgray">
+            </colgroup>
+            <!-- table header -->
+             <thead> <!-- where we can define the information of table or data-->
+                <tr> <!--table row-->
+                    <th>Name</th> <!--table heading (make the text is bold mark as important)-->
+                    <th>Gender</th>
+                    <th>Position</th>
+                    <th>Salary</th>
+                </tr>
+             </thead>
+
+             <!-- table body -->
+              <tbody>  <!-- the place where we can define the body of table or we can say define record of each table data-->
+
+                <tr>
+                    <td>Koko</td> <!-- table data-->
+                    <td>Male</td>
+                    <td>FullStack Web Developer</td>
+                    <td>100<sup>$</sup></td>
+                </tr>
+                <tr>
+                    <td rowspan="2">Koko001</td> <!-- table data-->
+                    <td>Female</td>
+                    <td>UX/UI Expertise</td>
+                    <td>700<sup>$</sup></td>
+                </tr>
+                <tr>
+                    <!-- <td>Koko001</td> -->
+                    <td>Male</td>
+                    <td>Backend Developer</td>
+                    <td>200<sup>$</sup></td>
+                </tr>
+              </tbody>
+
+              <!-- table footer -->
+               <tfoot> <!-- use for summary data of table-->
+                <tr>
+                    
+                    <th colspan="3">Total Salary:</th>
+                    <th>1000 <sup>$</sup> </th>
+                </tr>
+               </tfoot>
+        </table>
+
+</body>
+
+</html>

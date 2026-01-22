@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>learn selector</title>
+    <style>
+        /* Universal Selector */
+        * {
+            font-family: sans-serif;
+        }
+
+        /* Type Selector */
+        h3 {
+            color: darkblue;
+        }
+
+        /* Class Selector */
+        .highlight {
+            background-color: yellow;
+            padding: 5px;
+        }
+
+        /* Attribute Selector */
+        [title] {
+            border-bottom: 2px dashed red;
+            cursor: help;
+        }
+
+        /* ID Selector */
+        #unique-element {
+            color: white;
+            background-color: black;
+            padding: 10px;
+        }
+
+        /* Group Selector */
+        .highlight[title] {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <h1>Basic Selectors</h1>
+
+    <!-- Type Selector -->
+    <h3>Type Selector</h3>
+    <p>This h3 element is styled by the type selector.</p>
+
+    <!-- Class Selector -->
+    <h3>Class Selector</h3>
+    <p class="highlight">This paragraph is styled by the .highlight class selector.</p>
+
+    <!-- Attribute Selector -->
+    <h3>Attribute Selector</h3>
+    <p title="Hover me">This paragraph has a title attribute and is styled by the [title] attribute selector.</p>
+
+    <!-- ID Selector -->
+    <h3>ID Selector</h3>
+    <div id="unique-element">This div is styled by the #unique-element ID selector.</div>
+
+    <!-- Universal Selector -->
+    <h3>Universal Selector</h3>
+    <p>The * selector applies styles (like font-family) to all elements.</p>
+
+    <!-- Group Selector -->
+    <h3>Group Selector</h3>
+    <p class="highlight" title="Grouped Selector" >This paragraph is styled by both the .highlight class and the [title] attribute selectors.</p>
+
+</body>
+
+</html>

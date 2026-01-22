@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Clinic Management System - Presentation</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="presentation-container">
+        <!-- Slide 1: Title -->
+        <div class="slide active" data-slide="1">
+            <div class="slide-content">
+                <h1 class="main-title">Clinic Management System</h1>
+                <p class="subtitle">Streamlining Healthcare Administration</p>
+                <div class="presenter-info">
+                    <p>MIS Assignment Project</p>
+                    <p class="date">December 2025</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 2: Introduction -->
+        <div class="slide" data-slide="2">
+            <div class="slide-content">
+                <h2>Introduction</h2>
+                <div class="content-box">
+                    <h3>What is a Clinic Management System?</h3>
+                    <p>A comprehensive digital solution designed to manage all aspects of clinic operations, from
+                        patient registration to appointment scheduling and medical records management.</p>
+                    <ul>
+                        <li>Automates administrative tasks</li>
+                        <li>Improves patient care quality</li>
+                        <li>Enhances operational efficiency</li>
+                        <li>Reduces paperwork and errors</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 3: Problem Statement -->
+        <div class="slide" data-slide="3">
+            <div class="slide-content">
+                <h2>Problem Statement</h2>
+                <div class="content-box">
+                    <h3>Current Challenges in Clinic Management</h3>
+                    <div class="problem-grid">
+                        <div class="problem-item">
+                            <span class="icon">📋</span>
+                            <h4>Manual Record Keeping</h4>
+                            <p>Time-consuming paper-based patient records</p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="icon">⏰</span>
+                            <h4>Scheduling Conflicts</h4>
+                            <p>Double bookings and missed appointments</p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="icon">💰</span>
+                            <h4>Billing Errors</h4>
+                            <p>Manual billing leads to calculation mistakes</p>
+                        </div>
+                        <div class="problem-item">
+                            <span class="icon">🔍</span>
+                            <h4>Data Retrieval</h4>
+                            <p>Difficulty accessing patient history quickly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 4: System Objectives -->
+        <div class="slide" data-slide="4">
+            <div class="slide-content">
+                <h2>System Objectives</h2>
+                <div class="content-box">
+                    <div class="objectives-list">
+                        <div class="objective">
+                            <span class="number">1</span>
+                            <div class="objective-text">
+                                <h4>Digitalize Patient Records</h4>
+                                <p>Create electronic health records accessible anytime</p>
+                            </div>
+                        </div>
+                        <div class="objective">
+                            <span class="number">2</span>
+                            <div class="objective-text">
+                                <h4>Automate Appointment Scheduling</h4>
+                                <p>Enable online booking and automated reminders</p>
+                            </div>
+                        </div>
+                        <div class="objective">
+                            <span class="number">3</span>
+                            <div class="objective-text">
+                                <h4>Streamline Billing Process</h4>
+                                <p>Generate accurate invoices automatically</p>
+                            </div>
+                        </div>
+                        <div class="objective">
+                            <span class="number">4</span>
+                            <div class="objective-text">
+                                <h4>Improve Data Security</h4>
+                                <p>Protect sensitive patient information</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 5: System Features -->
+        <div class="slide" data-slide="5">
+            <div class="slide-content">
+                <h2>Key Features</h2>
+                <div class="content-box">
+                    <div class="features-grid">
+                        <div class="feature-card">
+                            <h4>👤 Patient Management</h4>
+                            <ul>
+                                <li>Patient registration</li>
+                                <li>Medical history tracking</li>
+                                <li>Contact information</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📅 Appointment System</h4>
+                            <ul>
+                                <li>Online booking</li>
+                                <li>Calendar view</li>
+                                <li>SMS/Email reminders</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h4>👨‍⚕️ Doctor Management</h4>
+                            <ul>
+                                <li>Doctor profiles</li>
+                                <li>Specializations</li>
+                                <li>Availability schedule</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h4>💊 Prescription Handling</h4>
+                            <ul>
+                                <li>Digital prescriptions</li>
+                                <li>Medication history</li>
+                                <li>Drug interactions</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h4>💳 Billing & Payments</h4>
+                            <ul>
+                                <li>Invoice generation</li>
+                                <li>Payment tracking</li>
+                                <li>Insurance claims</li>
+                            </ul>
+                        </div>
+                        <div class="feature-card">
+                            <h4>📊 Reports & Analytics</h4>
+                            <ul>
+                                <li>Patient statistics</li>
+                                <li>Revenue reports</li>
+                                <li>Performance metrics</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 6: System Architecture -->
+        <div class="slide" data-slide="6">
+            <div class="slide-content">
+                <h2>System Architecture</h2>
+                <div class="content-box">
+                    <div class="architecture-diagram">
+                        <div class="layer">
+                            <h4>Presentation Layer</h4>
+                            <p>Web Interface (HTML, CSS, JavaScript)</p>
+                        </div>
+                        <div class="arrow">↓</div>
+                        <div class="layer">
+                            <h4>Application Layer</h4>
+                            <p>Business Logic & Processing</p>
+                        </div>
+                        <div class="arrow">↓</div>
+                        <div class="layer">
+                            <h4>Data Layer</h4>
+                            <p>Database Management System</p>
+                        </div>
+                    </div>
+                    <div class="tech-stack">
+                        <h4>Technology Stack</h4>
+                        <p><strong>Frontend:</strong> HTML5, CSS3, JavaScript</p>
+                        <p><strong>Backend:</strong> Node.js / PHP</p>
+                        <p><strong>Database:</strong> MySQL / PostgreSQL</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 7: User Roles -->
+        <div class="slide" data-slide="7">
+            <div class="slide-content">
+                <h2>User Roles & Access Levels</h2>
+                <div class="content-box">
+                    <div class="roles-container">
+                        <div class="role-card">
+                            <div class="role-icon">👨‍💼</div>
+                            <h4>Administrator</h4>
+                            <ul>
+                                <li>Full system access</li>
+                                <li>User management</li>
+                                <li>System configuration</li>
+                                <li>Reports generation</li>
+                            </ul>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-icon">👨‍⚕️</div>
+                            <h4>Doctor</h4>
+                            <ul>
+                                <li>View appointments</li>
+                                <li>Access patient records</li>
+                                <li>Write prescriptions</li>
+                                <li>Update medical history</li>
+                            </ul>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-icon">💁‍♀️</div>
+                            <h4>Receptionist</h4>
+                            <ul>
+                                <li>Patient registration</li>
+                                <li>Appointment scheduling</li>
+                                <li>Basic patient info</li>
+                                <li>Payment collection</li>
+                            </ul>
+                        </div>
+                        <div class="role-card">
+                            <div class="role-icon">👤</div>
+                            <h4>Patient</h4>
+                            <ul>
+                                <li>Book appointments</li>
+                                <li>View medical history</li>
+                                <li>Access prescriptions</li>
+                                <li>Update personal info</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 8: Database Design -->
+        <div class="slide" data-slide="8">
+            <div class="slide-content">
+                <h2>Database Design</h2>
+                <div class="content-box">
+                    <h3>Main Tables</h3>
+                    <div class="database-tables">
+                        <div class="table-card">
+                            <h4>Patients</h4>
+                            <p>patient_id, name, dob, gender, contact, address, blood_group</p>
+                        </div>
+                        <div class="table-card">
+                            <h4>Doctors</h4>
+                            <p>doctor_id, name, specialization, contact, schedule, qualification</p>
+                        </div>
+                        <div class="table-card">
+                            <h4>Appointments</h4>
+                            <p>appointment_id, patient_id, doctor_id, date, time, status</p>
+                        </div>
+                        <div class="table-card">
+                            <h4>Medical Records</h4>
+                            <p>record_id, patient_id, diagnosis, treatment, date, doctor_id</p>
+                        </div>
+                        <div class="table-card">
+                            <h4>Prescriptions</h4>
+                            <p>prescription_id, patient_id, doctor_id, medications, dosage, date</p>
+                        </div>
+                        <div class="table-card">
+                            <h4>Billing</h4>
+                            <p>bill_id, patient_id, amount, payment_status, date, services</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 9: Benefits -->
+        <div class="slide" data-slide="9">
+            <div class="slide-content">
+                <h2>System Benefits</h2>
+                <div class="content-box">
+                    <div class="benefits-grid">
+                        <div class="benefit-item">
+                            <span class="benefit-icon">⚡</span>
+                            <h4>Increased Efficiency</h4>
+                            <p>50% reduction in administrative time</p>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">✅</span>
+                            <h4>Improved Accuracy</h4>
+                            <p>Eliminates manual data entry errors</p>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">💰</span>
+                            <h4>Cost Savings</h4>
+                            <p>Reduced paperwork and storage costs</p>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">😊</span>
+                            <h4>Patient Satisfaction</h4>
+                            <p>Faster service and better care</p>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">🔒</span>
+                            <h4>Enhanced Security</h4>
+                            <p>Protected patient data with encryption</p>
+                        </div>
+                        <div class="benefit-item">
+                            <span class="benefit-icon">📈</span>
+                            <h4>Better Insights</h4>
+                            <p>Data-driven decision making</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 10: Implementation Plan -->
+        <div class="slide" data-slide="10">
+            <div class="slide-content">
+                <h2>Implementation Plan</h2>
+                <div class="content-box">
+                    <div class="timeline">
+                        <div class="phase">
+                            <div class="phase-number">Phase 1</div>
+                            <div class="phase-content">
+                                <h4>Planning & Analysis (2 weeks)</h4>
+                                <p>Requirements gathering, feasibility study</p>
+                            </div>
+                        </div>
+                        <div class="phase">
+                            <div class="phase-number">Phase 2</div>
+                            <div class="phase-content">
+                                <h4>Design (3 weeks)</h4>
+                                <p>System design, database design, UI/UX</p>
+                            </div>
+                        </div>
+                        <div class="phase">
+                            <div class="phase-number">Phase 3</div>
+                            <div class="phase-content">
+                                <h4>Development (8 weeks)</h4>
+                                <p>Coding, module integration, testing</p>
+                            </div>
+                        </div>
+                        <div class="phase">
+                            <div class="phase-number">Phase 4</div>
+                            <div class="phase-content">
+                                <h4>Deployment (2 weeks)</h4>
+                                <p>System installation, training, go-live</p>
+                            </div>
+                        </div>
+                        <div class="phase">
+                            <div class="phase-number">Phase 5</div>
+                            <div class="phase-content">
+                                <h4>Maintenance (Ongoing)</h4>
+                                <p>Support, updates, improvements</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 11: Cost Analysis -->
+        <div class="slide" data-slide="11">
+            <div class="slide-content">
+                <h2>Cost Analysis</h2>
+                <div class="content-box">
+                    <h3>Estimated Project Costs</h3>
+                    <div class="cost-table">
+                        <div class="cost-row header">
+                            <div class="cost-item">Item</div>
+                            <div class="cost-amount">Cost</div>
+                        </div>
+                        <div class="cost-row">
+                            <div class="cost-item">Software Development</div>
+                            <div class="cost-amount">$15,000</div>
+                        </div>
+                        <div class="cost-row">
+                            <div class="cost-item">Hardware & Infrastructure</div>
+                            <div class="cost-amount">$8,000</div>
+                        </div>
+                        <div class="cost-row">
+                            <div class="cost-item">Database & Hosting</div>
+                            <div class="cost-amount">$3,000</div>
+                        </div>
+                        <div class="cost-row">
+                            <div class="cost-item">Training & Documentation</div>
+                            <div class="cost-amount">$2,500</div>
+                        </div>
+                        <div class="cost-row">
+                            <div class="cost-item">Testing & Quality Assurance</div>
+                            <div class="cost-amount">$2,000</div>
+                        </div>
+                        <div class="cost-row total">
+                            <div class="cost-item"><strong>Total Investment</strong></div>
+                            <div class="cost-amount"><strong>$30,500</strong></div>
+                        </div>
+                    </div>
+                    <p class="roi-note">Expected ROI: 200% within 2 years</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 12: Conclusion -->
+        <div class="slide" data-slide="12">
+            <div class="slide-content">
+                <h2>Conclusion</h2>
+                <div class="content-box">
+                    <div class="conclusion-content">
+                        <h3>Why Choose Our Clinic Management System?</h3>
+                        <div class="conclusion-points">
+                            <div class="point">
+                                <span class="check">✓</span>
+                                <p>Comprehensive solution for all clinic needs</p>
+                            </div>
+                            <div class="point">
+                                <span class="check">✓</span>
+                                <p>User-friendly interface for all staff levels</p>
+                            </div>
+                            <div class="point">
+                                <span class="check">✓</span>
+                                <p>Scalable architecture for future growth</p>
+                            </div>
+                            <div class="point">
+                                <span class="check">✓</span>
+                                <p>Cost-effective with proven ROI</p>
+                            </div>
+                            <div class="point">
+                                <span class="check">✓</span>
+                                <p>Improves patient care and satisfaction</p>
+                            </div>
+                        </div>
+                        <div class="call-to-action">
+                            <h3>Transform Your Clinic Today!</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Slide 13: Q&A -->
+        <div class="slide" data-slide="13">
+            <div class="slide-content">
+                <h1 class="qa-title">Questions & Answers</h1>
+                <p class="qa-subtitle">Thank you for your attention!</p>
+                <div class="contact-info">
+                    <p>For more information, please contact:</p>
+                    <p>📧 Email: clinic.system@example.com</p>
+                    <p>📱 Phone: +855 XX XXX XXX</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Navigation -->
+        <div class="navigation">
+            <button class="nav-btn" id="prevBtn">←</button>
+            <span class="slide-counter">
+                <span id="currentSlide">1</span> / <span id="totalSlides">13</span>
+            </span>
+            <button class="nav-btn" id="nextBtn">→</button>
+        </div>
+
+        <!-- Slide Indicator -->
+        <div class="slide-indicators" id="slideIndicators"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

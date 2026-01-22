@@ -1,0 +1,12 @@
+.external-style {
+  color: #2a9d8f;
+}
+.item3 {
+grid-row: start / end;
+grid-column: start / end;
+grid-area: 
+justify-self
+align-self
+}
+
+

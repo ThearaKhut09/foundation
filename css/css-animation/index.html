@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS-Animation Demonstration</title>
+
+    <!-- inject internal style -->
+     <style>
+        .box{
+            width: 150px;
+            height: 150px; 
+            border-radius: 50%;
+            background-color: aqua;
+            text-align: center;
+        }
+
+
+        /* add animation */
+        /* long form */
+
+        .box{
+            /* animation-name: myAnimation;
+            animation-duration: 2s;
+            animation-timing-function: linear;
+            animation-iteration-count: infinite;
+            animation-delay: 1s;
+            animation-direction: alternate; */
+
+            /* shorthand form */
+            animation: myAnimation 2s linear 1s infinite alternate;
+        }
+
+        @keyframes myAnimation {
+            /* define the start and the end of animation */
+            0%{
+                /* apply css style */
+                margin-top: 0;
+            }50%{
+                margin-top: 100px;
+            }100%{
+                margin-top: 200px;
+            }
+        }
+     </style>
+</head>
+<body>
+
+    <!-- create element -->
+     <div class="box">
+        Animaiton
+     </div>
+    
+</body>
+</html>

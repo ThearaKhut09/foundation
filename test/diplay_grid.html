@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Display grid</title>
+    <style>
+        .container {
+            display: grid;
+            /* width: 300px;
+            height: 200px; */
+            /* កំណត់រចនាសម្ព័ន្ធ grid */
+            grid-template-columns: 1fr 1fr 1fr; /* បង្កើតជួរឈរចំនួន ៣ដែលមានទំហំស្មើគ្នា*/
+            grid-template-rows: 100px auto; /* ជួរដេកទី១មានកម្ពស់100pxនិងជួរទី២​ auto */
+            grid-template-areas:
+                "header header header"
+                "sidebar content content"
+                "footer  footer  footer";
+            gap: 10px;
+            border: 2px solid black;
+            padding: 10px;
+        }
+
+        .item {
+            background-color: lightgreen;
+            border: 1px solid green;
+            padding: 12px;
+        }
+
+        .header {
+            grid-area: header;
+        }
+
+        .sidebar {
+            grid-area: sidebar;
+        }
+
+        .content {
+            grid-area: content;
+        }
+
+        .footer {
+            grid-area: footer;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header class="item header">Header</header>
+        <aside class="item sidebar">Sidebar</aside>
+        <main class="item content">Content</main>
+        <footer class="item footer">Footer</footer>
+    </div>
+</body>
+
+</html>
